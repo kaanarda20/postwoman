@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Postwoman
 
 API istemcisi ve öğrenme aracı.
@@ -27,3 +28,6 @@ npm run dev
 | Cmd+T | Yeni sekme |
 | Cmd+W | Sekme kapat |
 | Cmd+K | Arama |
+=======
+# postwoman
+>>>>>>> 0ed106371403b0b5d5dddbc2ffa4f4086e8ca9f6
